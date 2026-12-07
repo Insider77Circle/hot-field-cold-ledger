@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="900" height="640" fill="#05060a"/>
+<defs>
+  <marker id="aC" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#00f0ff"/></marker>
+  <marker id="aM" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#ff2ea6"/></marker>
+  <marker id="aA" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#ffb020"/></marker>
+  <marker id="aR" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#ff3b30"/></marker>
+</defs>
+<text x="450" y="36" text-anchor="middle" font-size="25" font-weight="700" fill="#ff2ea6">THE PROMOTION GATE</text>
+<text x="450" y="58" text-anchor="middle" font-size="13" fill="#ffd7f2">A region earns permanence &#8212; or it stays hot, gets blocked, or gets quarantined</text>
+
+<!-- main flow, centre column x 300-600 -->
+<g>
+<rect x="300" y="80" width="300" height="56" rx="10" fill="#0b1020" stroke="#ff7755" stroke-width="2"/>
+<text x="450" y="104" text-anchor="middle" font-size="15" font-weight="700" fill="#ffb59d">FIELD CLUSTER</text>
+<text x="450" y="124" text-anchor="middle" font-size="11" fill="#c9d6ff">a connected region of the memory graph</text>
+
+<path d="M450 136 V162" stroke="#00f0ff" stroke-width="2.5" marker-end="url(#aC)"/>
+<rect x="300" y="166" width="300" height="86" rx="10" fill="#0b1020" stroke="#00f0ff" stroke-width="2"/>
+<text x="450" y="190" text-anchor="middle" font-size="15" font-weight="700" fill="#00f0ff">STABILISATION CHECKS</text>
+<text x="450" y="212" text-anchor="middle" font-size="12" fill="#c9f6ff">flux F<tspan baseline-shift="sub" font-size="9">R</tspan> &lt; &#949; &#183; Dirichlet energy D<tspan baseline-shift="sub" font-size="9">R</tspan> low</text>
+<text x="450" y="232" text-anchor="middle" font-size="12" fill="#c9f6ff">boundary agreement B<tspan baseline-shift="sub" font-size="9">R</tspan> low</text>
+
+<path d="M450 252 V278" stroke="#00f0ff" stroke-width="2.5" marker-end="url(#aC)"/>
+<rect x="300" y="282" width="300" height="56" rx="10" fill="#0b1020" stroke="#ffb020" stroke-width="2"/>
+<text x="450" y="306" text-anchor="middle" font-size="15" font-weight="700" fill="#ffb020">DWELL WINDOW W</text>
+<text x="450" y="326" text-anchor="middle" font-size="11" fill="#ffe1a8">all three hold continuously &#8212; any write restarts the clock</text>
+
+<path d="M450 338 V364" stroke="#00f0ff" stroke-width="2.5" marker-end="url(#aC)"/>
+<rect x="300" y="368" width="300" height="72" rx="10" fill="#160b22" stroke="#ff2ea6" stroke-width="2"/>
+<text x="450" y="392" text-anchor="middle" font-size="15" font-weight="700" fill="#ff2ea6">VERIFIER CONSENSUS + GOVERNOR</text>
+<text x="450" y="412" text-anchor="middle" font-size="12" fill="#ffd7f2">&#8805;2 independent verifiers attest facts vs receipts</text>
+<text x="450" y="430" text-anchor="middle" font-size="12" fill="#ffd7f2">JEV evaluation must be non-blocking</text>
+
+<path d="M450 440 V466" stroke="#34ffb0" stroke-width="3" marker-end="url(#aC)"/>
+<rect x="300" y="470" width="300" height="62" rx="10" fill="#123a2a" stroke="#34ffb0" stroke-width="2.5"/>
+<text x="450" y="496" text-anchor="middle" font-size="16" font-weight="700" fill="#34ffb0">COMMIT TO LEDGER</text>
+<text x="450" y="516" text-anchor="middle" font-size="11" fill="#d2ffe9">region becomes anchored &#8212; a fixed boundary condition</text>
+</g>
+
+<!-- side exit: frustration blocked -->
+<path d="M600 209 H700" stroke="#ffb020" stroke-width="2.5" marker-end="url(#aA)"/>
+<rect x="704" y="162" width="176" height="94" rx="10" fill="#241a05" stroke="#ffb020" stroke-width="2"/>
+<text x="792" y="188" text-anchor="middle" font-size="13" font-weight="700" fill="#ffb020">FRUSTRATION</text>
+<text x="792" y="208" text-anchor="middle" font-size="12" fill="#ffe1a8">unresolved &#8594;</text>
+<text x="792" y="230" text-anchor="middle" font-size="13" font-weight="700" fill="#ffb020">PROMOTION BLOCKED</text>
+<text x="792" y="248" text-anchor="middle" font-size="10" fill="#c9b280">hard blocker, not a score</text>
+
+<!-- side exit: not yet -->
+<path d="M300 310 H196" stroke="#00f0ff" stroke-width="2" marker-end="url(#aC)"/>
+<rect x="20" y="282" width="172" height="56" rx="10" fill="#0b1020" stroke="#557799" stroke-width="1.5"/>
+<text x="106" y="306" text-anchor="middle" font-size="13" font-weight="700" fill="#9fb6c2">STILL HOT</text>
+<text x="106" y="326" text-anchor="middle" font-size="10" fill="#7f8ba3">re-eligible later</text>
+
+<!-- side exit: quarantine -->
+<path d="M600 404 H700" stroke="#ff3b30" stroke-width="2.5" marker-end="url(#aR)"/>
+<rect x="704" y="356" width="176" height="120" rx="10" fill="#260a0a" stroke="#ff3b30" stroke-width="2"/>
+<text x="792" y="382" text-anchor="middle" font-size="13" font-weight="700" fill="#ff6b60">UNVERIFIED SPIKE</text>
+<text x="792" y="404" text-anchor="middle" font-size="12" fill="#ffb3ab">&#8594; QUARANTINE</text>
+<text x="792" y="426" text-anchor="middle" font-size="11" fill="#ffb3ab">region frozen, excluded</text>
+<text x="792" y="444" text-anchor="middle" font-size="11" fill="#ffb3ab">from retrieval</text>
+<text x="792" y="464" text-anchor="middle" font-size="10" fill="#c98a84">human / verifier-gated exit</text>
+<path d="M792 476 V540 H604" fill="none" stroke="#ff3b30" stroke-width="2" marker-end="url(#aR)"/>
+<rect x="330" y="548" width="240" height="48" rx="10" fill="#260a0a" stroke="#ff3b30" stroke-width="1.5"/>
+<text x="450" y="570" text-anchor="middle" font-size="12" font-weight="700" fill="#ff6b60">CONFIRMED POISONING?</text>
+<text x="450" y="588" text-anchor="middle" font-size="11" fill="#ffb3ab">rollback to last verified checkpoint</text>
+<text x="792" y="530" font-size="10" fill="#c98a84">rollback itself is appended to the ledger</text>
+
+<text x="450" y="628" text-anchor="middle" font-size="11" fill="#556070">Cooling is a state a region must stay in, not a moment it passes through.</text>
+</svg>

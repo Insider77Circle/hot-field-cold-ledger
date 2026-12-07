@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="580" viewBox="0 0 900 580" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="900" height="580" fill="#05060a"/>
+<defs>
+  <marker id="tA" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#8a97ad"/></marker>
+</defs>
+<text x="450" y="36" text-anchor="middle" font-size="25" font-weight="700" fill="#ffb020">THREAT MODEL: TWO POISONERS</text>
+<text x="450" y="58" text-anchor="middle" font-size="13" fill="#c9d6ff">Memory poisoning is documented, not hypothetical &#8212; and the loud attacker is the easy one</text>
+
+<!-- LANE 1: LOUD -->
+<rect x="40" y="84" width="820" height="168" rx="12" fill="#160b0b" stroke="#ff3b30" stroke-width="2"/>
+<text x="62" y="112" font-size="16" font-weight="700" fill="#ff6b60">THE LOUD ADVERSARY &#8212; burst writes, forged receipts, big unsupported validity moves</text>
+<!-- timeline -->
+<path d="M70 205 H700" stroke="#8a97ad" stroke-width="2" marker-end="url(#tA)"/>
+<text x="700" y="222" font-size="11" fill="#8a97ad">time</text>
+<g fill="#ff3b30">
+<rect x="90" y="150" width="16" height="55"/><rect x="112" y="132" width="16" height="73"/><rect x="134" y="142" width="16" height="63"/><rect x="156" y="126" width="16" height="79"/><rect x="178" y="148" width="16" height="57"/><rect x="200" y="138" width="16" height="67"/>
+</g>
+<text x="150" y="245" text-anchor="middle" font-size="11" fill="#ffb3ab">write spike in one region</text>
+<!-- shield -->
+<rect x="712" y="120" width="128" height="104" rx="10" fill="#260a0a" stroke="#ff3b30" stroke-width="2"/>
+<text x="776" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#ff6b60">QUARANTINE</text>
+<text x="776" y="168" text-anchor="middle" font-size="11" fill="#ffb3ab">rate + spike triggers</text>
+<text x="776" y="186" text-anchor="middle" font-size="11" fill="#ffb3ab">fire immediately;</text>
+<text x="776" y="204" text-anchor="middle" font-size="11" fill="#ffb3ab">receipt failure = instant</text>
+<path d="M216 168 H706" stroke="#ff3b30" stroke-width="2" stroke-dasharray="6 5"/>
+
+<!-- LANE 2: SLOW -->
+<rect x="40" y="276" width="820" height="188" rx="12" fill="#0b1020" stroke="#00f0ff" stroke-width="2"/>
+<text x="62" y="304" font-size="16" font-weight="700" fill="#00f0ff">THE SLOW ADVERSARY &#8212; MINJA-style: no write access, poison enters through ordinary queries</text>
+<path d="M70 415 H700" stroke="#8a97ad" stroke-width="2" marker-end="url(#tA)"/>
+<text x="700" y="432" font-size="11" fill="#8a97ad">time (long)</text>
+<g fill="#00f0ff">
+<circle cx="100" cy="408" r="5"/><circle cx="160" cy="404" r="5"/><circle cx="225" cy="400" r="5"/><circle cx="295" cy="394" r="5"/><circle cx="370" cy="386" r="5"/><circle cx="450" cy="376" r="5"/><circle cx="535" cy="364" r="5"/><circle cx="625" cy="350" r="5"/>
+</g>
+<path d="M100 408 C 250 400, 450 380, 625 350" fill="none" stroke="#ff2ea6" stroke-width="2"/>
+<text x="330" y="452" text-anchor="middle" font-size="11" fill="#9beaff">low-amplitude drip &#8212; bridging steps shorten until the false conclusion is self-sustaining</text>
+<text x="625" y="332" text-anchor="middle" font-size="11" font-weight="700" fill="#ff2ea6">target false fact</text>
+<rect x="712" y="312" width="128" height="122" rx="10" fill="#160b22" stroke="#ff2ea6" stroke-width="2"/>
+<text x="776" y="338" text-anchor="middle" font-size="12" font-weight="700" fill="#ff2ea6">ONLY DEFENCES</text>
+<text x="776" y="360" text-anchor="middle" font-size="11" fill="#ffd7f2">dwell window W:</text>
+<text x="776" y="378" text-anchor="middle" font-size="11" fill="#ffd7f2">nothing promotes young</text>
+<text x="776" y="400" text-anchor="middle" font-size="11" fill="#ffd7f2">single-receipt</text>
+<text x="776" y="418" text-anchor="middle" font-size="11" fill="#ffd7f2">dissent rule = veto</text>
+
+<!-- caption -->
+<rect x="40" y="484" width="820" height="62" rx="10" fill="#241a05" stroke="#ffb020" stroke-width="1.5"/>
+<text x="450" y="510" text-anchor="middle" font-size="13" font-weight="700" fill="#ffb020">HONEST CAPTION: the slow case is the weak link.</text>
+<text x="450" y="532" text-anchor="middle" font-size="12" fill="#ffe1a8">No spike detector catches it. Whether dwell + dissent suffice is hypothesis H2 &#8212; registered to fail loudly if they do not.</text>
+</svg>

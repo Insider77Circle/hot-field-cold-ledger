@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="660" viewBox="0 0 900 660" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="900" height="660" fill="#05060a"/>
+<defs>
+  <marker id="arrC" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#00f0ff"/></marker>
+  <marker id="arrM" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#ff2ea6"/></marker>
+  <marker id="arrA" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#ffb020"/></marker>
+</defs>
+<text x="450" y="36" text-anchor="middle" font-size="26" font-weight="700" fill="#00f0ff">HOT FIELD &#183; COLD LEDGER</text>
+<text x="450" y="58" text-anchor="middle" font-size="13" fill="#9beaff">Two-tier agent memory &#8212; promotion gated by measured field stabilisation</text>
+
+<!-- HOT FIELD -->
+<rect x="70" y="78" width="760" height="218" rx="14" fill="#0b1020" stroke="#ff5533" stroke-width="2"/>
+<text x="92" y="106" font-size="17" font-weight="700" fill="#ff7755">TIER 1 &#8212; THE HOT FIELD</text>
+<text x="92" y="126" font-size="12" fill="#c9d6ff">Activation a diffuses over the graph Laplacian L = D &#8722; A &#183; Validity &#957; never diffuses (evidence events only)</text>
+<!-- lattice edges -->
+<g stroke="#334466" stroke-width="1.2">
+<path d="M150 165 H750 M150 205 H750 M150 245 H750"/>
+<path d="M150 165 V245 M250 165 V245 M350 165 V245 M450 165 V245 M550 165 V245 M650 165 V245 M750 165 V245"/>
+<path d="M150 165 L250 205 L350 165 L450 205 L550 165 L650 205 L750 165 M150 245 L250 205 L350 245 L450 205 L550 245 L650 205 L750 245"/>
+</g>
+<!-- diffusion arrows -->
+<g stroke="#00f0ff" stroke-width="1.6" fill="none" marker-end="url(#arrC)">
+<path d="M168 158 H232"/><path d="M368 198 H432"/><path d="M568 238 H632"/>
+</g>
+<!-- nodes: heat coloured -->
+<g stroke="#05060a" stroke-width="1.5">
+<circle cx="150" cy="165" r="13" fill="#ff3b30"/><circle cx="250" cy="165" r="13" fill="#ff9500"/><circle cx="350" cy="165" r="13" fill="#ffd60a"/><circle cx="450" cy="165" r="13" fill="#7dd3fc"/><circle cx="550" cy="165" r="13" fill="#38bdf8"/><circle cx="650" cy="165" r="13" fill="#2563eb"/><circle cx="750" cy="165" r="13" fill="#1e40af"/>
+<circle cx="150" cy="205" r="13" fill="#ff9500"/><circle cx="250" cy="205" r="13" fill="#ff3b30"/><circle cx="350" cy="205" r="13" fill="#ffb020"/><circle cx="450" cy="205" r="13" fill="#38bdf8"/><circle cx="550" cy="205" r="13" fill="#2563eb"/><circle cx="650" cy="205" r="13" fill="#1d4ed8"/><circle cx="750" cy="205" r="13" fill="#172554"/>
+<circle cx="150" cy="245" r="13" fill="#ffd60a"/><circle cx="250" cy="245" r="13" fill="#ff9500"/><circle cx="350" cy="245" r="13" fill="#7dd3fc"/><circle cx="450" cy="245" r="13" fill="#2563eb"/><circle cx="550" cy="245" r="13" fill="#1e40af"/><circle cx="650" cy="245" r="13" fill="#172554"/><circle cx="750" cy="245" r="13" fill="#172554"/>
+</g>
+<ellipse cx="650" cy="205" rx="118" ry="58" fill="none" stroke="#00f0ff" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="650" y="282" text-anchor="middle" font-size="12" font-weight="700" fill="#00f0ff">COOLING REGION &#8212; flux, energy &amp; boundary agreement all low</text>
+<text x="150" y="282" font-size="11" fill="#ffaa88">hot / contested</text>
+<text x="300" y="282" font-size="11" fill="#8ecbff">&#8594; settling &#8594;</text>
+
+<!-- down arrow to gate -->
+<path d="M450 296 V322" stroke="#ffb020" stroke-width="3" marker-end="url(#arrA)"/>
+<text x="462" y="314" font-size="11" fill="#ffb020">candidate region</text>
+
+<!-- GATE -->
+<rect x="70" y="326" width="760" height="104" rx="14" fill="#160b22" stroke="#ff2ea6" stroke-width="2"/>
+<text x="92" y="354" font-size="17" font-weight="700" fill="#ff2ea6">THE PROMOTION GATE</text>
+<rect x="640" y="334" width="168" height="26" rx="13" fill="#ff2ea6"/>
+<text x="724" y="352" text-anchor="middle" font-size="12" font-weight="700" fill="#05060a">JEV GOVERNOR</text>
+<g font-size="13" fill="#ffd7f2">
+<text x="92" y="382">flux &#8706;T/&#8706;t &lt; &#949;  &#183;  Dirichlet energy D<tspan baseline-shift="sub" font-size="9">R</tspan> low  &#183;  boundary agreement B<tspan baseline-shift="sub" font-size="9">R</tspan> low</text>
+<text x="92" y="406">dwell window W sustained  &#183;  frustration f<tspan baseline-shift="sub" font-size="9">R</tspan> = 0  &#183;  verifier consensus (single-receipt dissent = veto)</text>
+</g>
+
+<path d="M450 430 V456" stroke="#00f0ff" stroke-width="3" marker-end="url(#arrC)"/>
+<text x="462" y="448" font-size="11" fill="#00f0ff">COMMIT (async, off the inference path)</text>
+
+<!-- LEDGER -->
+<rect x="70" y="460" width="760" height="118" rx="14" fill="#07131c" stroke="#00f0ff" stroke-width="2"/>
+<text x="92" y="488" font-size="17" font-weight="700" fill="#00f0ff">TIER 2 &#8212; THE COLD LEDGER</text>
+<text x="92" y="508" font-size="12" fill="#9beaff">Append-only &#183; hash-chained &#183; per-block Merkle root &#183; Certificate-Transparency style &#183; never rewritten</text>
+<g>
+<rect x="110" y="520" width="130" height="38" rx="7" fill="#0e2a3a" stroke="#00f0ff"/><text x="175" y="544" text-anchor="middle" font-size="12" fill="#c9f6ff">BLOCK n&#8722;1</text>
+<rect x="290" y="520" width="130" height="38" rx="7" fill="#0e2a3a" stroke="#00f0ff"/><text x="355" y="544" text-anchor="middle" font-size="12" fill="#c9f6ff">BLOCK n</text>
+<rect x="470" y="520" width="130" height="38" rx="7" fill="#123a2a" stroke="#34ffb0"/><text x="535" y="544" text-anchor="middle" font-size="12" fill="#d2ffe9">BLOCK n+1 &#10003;</text>
+<rect x="650" y="520" width="130" height="38" rx="7" fill="#0e2a3a" stroke="#557788"/><text x="715" y="544" text-anchor="middle" font-size="12" fill="#9fb6c2">checkpoint &#8230;</text>
+<path d="M240 539 H290 M420 539 H470 M600 539 H650" stroke="#00f0ff" stroke-width="2" marker-end="url(#arrC)"/>
+<text x="265" y="530" text-anchor="middle" font-size="10" fill="#00f0ff">hash</text>
+<text x="445" y="530" text-anchor="middle" font-size="10" fill="#00f0ff">hash</text>
+</g>
+
+<!-- feedback anchors -->
+<path d="M70 519 C 22 519, 22 205, 62 205" fill="none" stroke="#ff2ea6" stroke-width="2.5" marker-end="url(#arrM)"/>
+<path d="M830 519 C 878 519, 878 205, 838 205" fill="none" stroke="#ff2ea6" stroke-width="2.5" marker-end="url(#arrM)"/>
+<text x="30" y="370" font-size="12" font-weight="700" fill="#ff2ea6" transform="rotate(-90 30 370)" text-anchor="middle">anchors = fixed boundary conditions</text>
+<text x="872" y="370" font-size="12" font-weight="700" fill="#ff2ea6" transform="rotate(90 872 370)" text-anchor="middle">anchors resist later drift (finite stiffness)</text>
+
+<text x="450" y="616" text-anchor="middle" font-size="12" fill="#7f8ba3">Activation diffuses. Validity does not. Permanence is measured, not judged.</text>
+<text x="450" y="638" text-anchor="middle" font-size="11" fill="#556070">Hypothesis paper &#8212; nothing built, nothing measured. Published for discussion.</text>
+</svg>
